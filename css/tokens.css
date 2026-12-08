@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Glen's Bakehouse — Design Tokens (Adapted from delice.ca)
+   Palette: Deep Espresso (#2B1D14) & Roasted Amber Gold (#E8A24A)
+   ========================================================================== */
+
+:root {
+  /* Layout & Header Dimensions */
+  --header-banner-height: 3.5rem;
+  --header-inner-height: clamp(64px, 47.0986px + 4.50704vw, 6.25rem);
+  --header-height: calc(var(--header-banner-height) + var(--header-inner-height));
+  --menu-banner-height: 2.75rem;
+  --menu-nav-height: 3.75rem;
+  --promotion-media-size: min(32rem, 52vh);
+
+  /* Section & Container Spacing Scale */
+  --section-spacing-top-default: clamp(56px, 38px + 5.5vw, 7.5rem);
+  --section-spacing-bottom-default: clamp(56px, 38px + 5.5vw, 7.5rem);
+  --section-spacing-top-compact: clamp(48px, 36px + 2vw, 4.5rem);
+  --section-spacing-bottom-compact: clamp(48px, 36px + 2vw, 4.5rem);
+  --container-spacing-md: clamp(20px, 16px + 2.8vw, 4rem);
+
+  /* Deep Espresso & Amber Gold Palette */
+  --bg-espresso: #2b1d14;
+  --bg-espresso-rgb: 43, 29, 20;
+  --bg-espresso-deep: #21150e;
+  --bg-espresso-elevated: #36251a;
+  --bg-espresso-warm: #422d20;
+
+  --accent-gold: #e8a24a;
+  --accent-gold-rgb: 232, 162, 74;
+  --accent-gold-hover: #f2b76b;
+  --ink-on-gold: #2b1d14;
+
+  --ink-cream: #f7efe2;
+  --ink-cream-rgb: 247, 239, 226;
+  --ink-muted: #d6c3ad;
+
+  --neutral-100: #36251a;
+  --neutral-100-rgb: 54, 37, 26;
+  --on-neutral-100: #f7efe2;
+  --on-neutral-100-alt: #e8a24a;
+
+  --neutral-300: #2b1d14;
+  --neutral-300-rgb: 43, 29, 20;
+  --on-neutral-300: #f7efe2;
+  --on-neutral-300-alt: #f7efe2;
+
+  --beige-200: #36251a;
+  --beige-200-rgb: 54, 37, 26;
+
+  --neutral-900: #180f0a;
+  --on-neutral-900: #f7efe2;
+
+  --primary-300: #e8a24a;
+  --primary-300-rgb: 232, 162, 74;
+  --on-primary-300: #2b1d14;
+  --on-primary-300-alt: #2b1d14;
+
+  --primary-500: #e8a24a;
+  --primary-500-rgb: 232, 162, 74;
+  --on-primary-500: #2b1d14;
+
+  --primary-900: #21150e;
+  --primary-900-rgb: 33, 21, 14;
+  --on-primary-900: #f7efe2;
+
+  --secondary-500: #3f2b1e;
+  --secondary-500-rgb: 63, 43, 30;
+  --on-secondary-500: #f7efe2;
+
+  --secondary-700: #21150e;
+  --secondary-700-rgb: 33, 21, 14;
+  --on-secondary-700: #f7efe2;
+
+  /* Supporting Promotion Backsplash & Architectural Tones */
+  --brick-500: #5c3121;
+  --caramel-500: #744a26;
+  --sage-500: #3d4732;
+  --mocha-500: #3a271c;
+  --roast-500: #4c2e1f;
+  --almond-600: #59402d;
+
+  /* Active Context Variables */
+  --current-background-color: var(--bg-espresso);
+  --current-color: var(--ink-cream);
+  --vw-diagonal: 150vmax;
+
+  /* Typography Families */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-italic: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Motion & Easing Curves */
+  --ease-out-expo: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --header-banner-height: 2.75rem;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --header-banner-height: 0px;
+  }
+}

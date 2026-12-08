@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>Menu — Glen's Bakehouse | Bannerghatta Road, Bengaluru</title>
+    <meta
+      name="description"
+      content="Explore the full menu at Glen's Bakehouse Bannerghatta Road: Red Velvet cupcakes, Belgian chocolate cakes, puffs, wood-fired sourdough pizzas, pastas, and specialty coffee."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/sections.css" />
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/pages.js"></script>
+  </head>
+  <body class="is-subpage">
+    <header class="c-header is-solid" data-module="header">
+      <div class="c-header_banner o-container">
+        <div class="c-header_banner-inner">
+          <div class="c-header_messages" aria-live="polite">
+            <div class="c-header_message o-typography -label-small" data-header="message">
+              <span>Fresh Counter</span>
+              <span class="c-header_message-dot" aria-hidden="true"></span>
+              <span>Cupcakes, cheesecakes &amp; puffs baked fresh all day.</span>
+            </div>
+            <div class="c-header_message o-typography -label-small" data-header="message">
+              <span>Custom Cakes</span>
+              <span class="c-header_message-dot" aria-hidden="true"></span>
+              <span>Pre-order 1 kg &amp; 2 kg celebration cakes at our Bannerghatta counter.</span>
+            </div>
+          </div>
+          <a class="c-header_hours-note o-typography -label-small" href="contact.html">
+            Bannerghatta Rd · 9:00 AM – 12:30 AM
+          </a>
+        </div>
+        <hr class="c-double-rule" />
+      </div>
+
+      <div class="c-header_inner o-container">
+        <nav class="c-header_nav -left" aria-label="Primary left">
+          <a class="c-header_link" href="../index.html">Home</a>
+          <a class="c-header_link is-active" href="menu.html">Menu</a>
+          <a class="c-header_link" href="about.html">Our Story</a>
+        </nav>
+
+        <a class="c-header_logo" href="../index.html">
+          <span class="c-header_logo-wordmark">Glen’s</span>
+          <span class="c-header_logo-sub">Est. 1981</span>
+        </a>
+
+        <nav class="c-header_nav -right" aria-label="Primary right">
+          <a class="c-header_link" href="../index.html#bestsellers">Bestsellers</a>
+          <a class="c-header_link" href="gallery.html">Gallery</a>
+          <a class="c-header_link" href="contact.html">Contact</a>
+        </nav>
+
+        <button class="c-header_burger" type="button" data-header="burger" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+            <line x1="0" y1="1" x2="20" y2="1" stroke="currentColor" stroke-width="1.5" />
+            <line x1="0" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.5" />
+            <line x1="0" y1="13" x2="20" y2="13" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="c-header_mobile-drawer" data-header="drawer" aria-hidden="true">
+      <div class="c-header_drawer-top">
+        <span class="o-typography -label-medium">Glen’s Bakehouse</span>
+        <button class="c-header_drawer-close" type="button" data-header="drawer-close" aria-label="Close menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 2L14 14M14 2L2 14" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+      <nav class="c-header_drawer-links" aria-label="Mobile navigation">
+        <a class="c-header_drawer-link" href="../index.html">Home</a>
+        <a class="c-header_drawer-link" href="menu.html">Menu</a>
+        <a class="c-header_drawer-link" href="about.html">About Us</a>
+        <a class="c-header_drawer-link" href="gallery.html">Gallery</a>
+        <a class="c-header_drawer-link" href="contact.html">Contact Us</a>
+      </nav>
+      <p class="o-typography -body-small">Open Daily · 9:00 AM – 12:30 AM</p>
+    </div>
+
+    <main data-page="menu">
+      <section class="c-page-header o-container">
+        <span class="c-overline">Bannerghatta Road Kitchen</span>
+        <h1 class="o-typography -display-medium">The Bakehouse Menu</h1>
+        <p class="c-page-header_subtitle o-typography -title-small" data-menu="service-note">
+          Freshly plated at our Bannerghatta Road café · Open daily 9:00 AM – 12:30 AM
+        </p>
+      </section>
+
+      <!-- Sticky Service & Category Filter Bar (Modeled on delice.ca/en/menus/) -->
+      <div class="c-menu-nav">
+        <div class="c-menu-nav_banner">
+          <div class="c-radio-group" role="radiogroup" aria-label="Service type">
+            <label class="c-radio">
+              <input type="radio" name="service" value="dine_in" checked />
+              <span>Dine In</span>
+            </label>
+            <label class="c-radio">
+              <input type="radio" name="service" value="takeaway" />
+              <span>Takeaway</span>
+            </label>
+            <label class="c-radio">
+              <input type="radio" name="service" value="delivery" />
+              <span>Delivery</span>
+            </label>
+          </div>
+          <input
+            class="c-menu-search"
+            type="search"
+            data-menu="search"
+            placeholder="Search cupcakes, pizza, coffee..."
+            aria-label="Search menu items"
+          />
+        </div>
+
+        <nav class="c-menu-nav_tabs" aria-label="Menu categories">
+          <button class="c-menu-tab is-active" type="button" data-menu="tab" data-category="all">All Bakes</button>
+          <button class="c-menu-tab" type="button" data-menu="tab" data-category="cakes">Cakes &amp; Cupcakes</button>
+          <button class="c-menu-tab" type="button" data-menu="tab" data-category="pastries">Pastries &amp; Brownies</button>
+          <button class="c-menu-tab" type="button" data-menu="tab" data-category="pizzas">Wood-Fired Pizzas</button>
+          <button class="c-menu-tab" type="button" data-menu="tab" data-category="savouries">Pastas &amp; Savouries</button>
+          <button class="c-menu-tab" type="button" data-menu="tab" data-category="coffee">Coffee &amp; Beverages</button>
+        </nav>
+      </div>
+
+      <section class="o-section -compact">
+        <div class="o-container">
+          <p class="c-menu_empty o-typography -title-small" data-menu="empty" hidden>
+            No bakes matched your search. Try “Red Velvet”, “Brownie”, “Pizza”, or “Coffee”.
+          </p>
+
+          <!-- Category 1: Cakes & Cupcakes -->
+          <div class="c-menu-category" data-menu="category" data-category-id="cakes">
+            <span class="c-overline">Signature Display</span>
+            <h2 class="o-typography -headline-large">Cakes, Cupcakes &amp; Cheesecakes</h2>
+            <div class="c-menu-list">
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Counter Favourite · Small Tarts</p>
+                  <h3 class="c-menu-item_title">Assorted Small Tarts (Chocolate / Caramel / Lemon)</h3>
+                  <p class="o-typography -body-small">Crisp bite-sized pastry shells filled with dark chocolate ganache, salted caramel, or lemon curd.</p>
+                </div>
+                <span class="c-menu-item_price">₹50 – ₹80</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Bestseller · Vegetarian / Eggless Option</p>
+                  <h3 class="c-menu-item_title">Red Velvet Cupcake</h3>
+                  <p class="o-typography -body-small">Moist cocoa-crimson sponge crowned with whipped cream cheese frosting.</p>
+                </div>
+                <span class="c-menu-item_price">₹240</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">House Special · Dessert Cup</p>
+                  <h3 class="c-menu-item_title">Red Velvet Sundae</h3>
+                  <p class="o-typography -body-small">Layered Red Velvet crumb, vanilla ice cream, warm fudge, and cream cheese swirl.</p>
+                </div>
+                <span class="c-menu-item_price">₹296</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Baked Fresh · Slice</p>
+                  <h3 class="c-menu-item_title">Blueberry Baked Cheesecake</h3>
+                  <p class="o-typography -body-small">Velvety cream cheese baked on a crisp biscuit base with house blueberry compote.</p>
+                </div>
+                <span class="c-menu-item_price">₹305</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Guest Favourite · Slice</p>
+                  <h3 class="c-menu-item_title">Classic Pineapple Cake &amp; Rainbow Layer Slice</h3>
+                  <p class="o-typography -body-small">Fresh cream pineapple cake alongside six-layer rainbow sponge in Swiss buttercream.</p>
+                </div>
+                <span class="c-menu-item_price">₹181</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Box of 6 · Assorted</p>
+                  <h3 class="c-menu-item_title">Cup Cakes Small (6) &amp; Assorted Box</h3>
+                  <p class="o-typography -body-small">Daily selection of Red Velvet, mango, strawberry cream &amp; vanilla minis.</p>
+                </div>
+                <span class="c-menu-item_price">₹187 – ₹204</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Dark Cocoa · Slice</p>
+                  <h3 class="c-menu-item_title">Belgian Chocolate Truffle Cake</h3>
+                  <p class="o-typography -body-small">Rich 70% dark chocolate ganache layered with tender cocoa sponge.</p>
+                </div>
+                <span class="c-menu-item_price">₹290</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Signature Sundae</p>
+                  <h3 class="c-menu-item_title">Belgian Chocolate Fudge Sundae</h3>
+                  <p class="o-typography -body-small">Warm brownie chunks, double-scoop vanilla &amp; chocolate ice cream, and molten fudge.</p>
+                </div>
+                <span class="c-menu-item_price">₹310</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Pastries, Donuts & Croissants -->
+          <div class="c-menu-category" data-menu="category" data-category-id="pastries">
+            <span class="c-overline">Warm From the Tray</span>
+            <h2 class="o-typography -headline-large">Donuts, Croissants, Tarts &amp; Brownies</h2>
+            <div class="c-menu-list">
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Everyday Counter · 5 Flavours</p>
+                  <h3 class="c-menu-item_title">Caramel, Blueberry &amp; Filled Donuts</h3>
+                  <p class="o-typography -body-small">Soft sugar-dusted filled caramel, chocolate &amp; vanilla donuts alongside glazed blueberry rings.</p>
+                </div>
+                <span class="c-menu-item_price">₹52</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Morning Bake · Flaky Pastry</p>
+                  <h3 class="c-menu-item_title">Butter, Chocolate &amp; Cheese Croissant</h3>
+                  <p class="o-typography -body-small">Golden laminated croissants baked fresh daily; Almond Croissant available at ₹120.</p>
+                </div>
+                <span class="c-menu-item_price">₹92 – ₹120</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Bestseller · Warmed</p>
+                  <h3 class="c-menu-item_title">Fudgy Choco &amp; Walnut Brownies</h3>
+                  <p class="o-typography -body-small">Crinkly top, molten dark chocolate centre, plain fudge (₹160) or roasted walnut (₹185).</p>
+                </div>
+                <span class="c-menu-item_price">₹160 – ₹185</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Shortcrust Tart</p>
+                  <h3 class="c-menu-item_title">Dark Chocolate &amp; Mini Chicken Tarts</h3>
+                  <p class="o-typography -body-small">Crisp shortcrust shells filled sweet with chocolate ganache or savoury creamy chicken (₹80).</p>
+                </div>
+                <span class="c-menu-item_price">₹80 – ₹140</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Wood-Fired Pizzas -->
+          <div class="c-menu-category" data-menu="category" data-category-id="pizzas">
+            <span class="c-overline">Stone-Deck Oven</span>
+            <h2 class="o-typography -headline-large">Wood-Fired &amp; Sourdough Pizzas</h2>
+            <div class="c-menu-list">
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Vegetarian · Sourdough 11"</p>
+                  <h3 class="c-menu-item_title">Classic Pizza Margherita</h3>
+                  <p class="o-typography -body-small">San Marzano tomato passata, fresh mozzarella, sweet basil, and extra-virgin olive oil.</p>
+                </div>
+                <span class="c-menu-item_price">₹584</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Vegetarian · Sourdough 11"</p>
+                  <h3 class="c-menu-item_title">Roasted Mushroom &amp; Caramelized Onion</h3>
+                  <p class="o-typography -body-small">Thyme-roasted button mushrooms, slow-caramelized onions, and aged cheddar.</p>
+                </div>
+                <span class="c-menu-item_price">₹640</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Non-Veg · House Favourite</p>
+                  <h3 class="c-menu-item_title">Smoked Pepperoni &amp; Basil</h3>
+                  <p class="o-typography -body-small">Crisp sourdough crust with pepperoni, blistered mozzarella, and chili honey drizzle.</p>
+                </div>
+                <span class="c-menu-item_price">₹720</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Non-Veg · Sourdough 11"</p>
+                  <h3 class="c-menu-item_title">Barbeque Roast Chicken Pizza</h3>
+                  <p class="o-typography -body-small">Char-grilled chicken, red onion rings, jalapeños, and smoky house BBQ glaze.</p>
+                </div>
+                <span class="c-menu-item_price">₹690</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Pastas & Savouries -->
+          <div class="c-menu-category" data-menu="category" data-category-id="savouries">
+            <span class="c-overline">All-Day Comforts</span>
+            <h2 class="o-typography -headline-large">Pastas, Puffs &amp; Breakfast Combos</h2>
+            <div class="c-menu-list">
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Bestseller · Oven Baked</p>
+                  <h3 class="c-menu-item_title">Classic Chicken Lasagna</h3>
+                  <p class="o-typography -body-small">Slow-simmered minced chicken ragù, creamy béchamel, and bubbling gratinated cheese.</p>
+                </div>
+                <span class="c-menu-item_price">₹498</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Vegetarian · Creamy Pink Sauce</p>
+                  <h3 class="c-menu-item_title">Penne Rosé Arrabbiata</h3>
+                  <p class="o-typography -body-small">Al dente penne tossed in spiced tomato-cream sauce with olives, garlic bread &amp; parmesan.</p>
+                </div>
+                <span class="c-menu-item_price">₹445</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Flaky Bakery Snack</p>
+                  <h3 class="c-menu-item_title">Paneer Puff, Mushroom Puff &amp; Cheese Rolls</h3>
+                  <p class="o-typography -body-small">Golden puff pastry envelopes (₹56), Mushroom Cheese Roll (₹80), and Veg Paneer Roll or Creamy Chicken Pies (₹115).</p>
+                </div>
+                <span class="c-menu-item_price">₹56 – ₹115</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Sides &amp; Warm Bowls</p>
+                  <h3 class="c-menu-item_title">Cheese Garlic Bread &amp; Potato Wedges</h3>
+                  <p class="o-typography -body-small">Golden garlic bread topped with melted cheese, crispy seasoned potato wedges &amp; broccoli soup.</p>
+                </div>
+                <span class="c-menu-item_price">₹195</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">9:00 AM – 3:00 PM</p>
+                  <h3 class="c-menu-item_title">Glen’s English Breakfast &amp; Toast</h3>
+                  <p class="o-typography -body-small">Eggs to order, chicken sausage or veg croquette, multigrain toast, baked beans &amp; coffee.</p>
+                </div>
+                <span class="c-menu-item_price">₹450</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Morning Sweet &amp; Bagels</p>
+                  <h3 class="c-menu-item_title">Buttermilk Pancakes &amp; Cream Cheese Bagels</h3>
+                  <p class="o-typography -body-small">Fluffy stacked pancakes with maple &amp; chocolate sauce, or toasted bagels with whipped cream cheese.</p>
+                </div>
+                <span class="c-menu-item_price">₹280</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Coffee & Beverages -->
+          <div class="c-menu-category -last" data-menu="category" data-category-id="coffee">
+            <span class="c-overline">Espresso &amp; Cocoa Bar</span>
+            <h2 class="o-typography -headline-large">Coffee &amp; Signature Beverages</h2>
+            <div class="c-menu-list">
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">House Special · Hot</p>
+                  <h3 class="c-menu-item_title">Willy’s Classic Hot Chocolate</h3>
+                  <p class="o-typography -body-small">Thick velvety Belgian hot chocolate finished with hand-shaved dark curls.</p>
+                </div>
+                <span class="c-menu-item_price">₹243</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Estate Roast</p>
+                  <h3 class="c-menu-item_title">Glen’s Signature Coffee</h3>
+                  <p class="o-typography -body-small">Balanced Chikmagalur Arabica espresso pulled smooth and aromatic.</p>
+                </div>
+                <span class="c-menu-item_price">₹202</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Single / Double Shot</p>
+                  <h3 class="c-menu-item_title">Artisan Cappuccino / Café Latte</h3>
+                  <p class="o-typography -body-small">Micro-foamed steamed milk poured over fresh double espresso.</p>
+                </div>
+                <span class="c-menu-item_price">₹180 – ₹297</span>
+              </div>
+              <div class="c-menu-item">
+                <div>
+                  <p class="c-menu-item_meta">Chilled Favourite</p>
+                  <h3 class="c-menu-item_title">Glen’s Signature Cold Coffee</h3>
+                  <p class="o-typography -body-small">Blended espresso, cocoa ice cream, and chilled milk — Bengaluru’s favourite pick-me-up.</p>
+                </div>
+                <span class="c-menu-item_price">₹289</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="o-section -compact c-hours-band" id="opening-hours" data-module="opening-hours">
+        <div class="o-container">
+          <div class="o-section_header -horizontal">
+            <div class="o-section_heading">
+              <span class="c-overline">Opening Hours · Bannerghatta Road</span>
+              <h2 class="o-section_title">Bakehouse &amp; Kitchen Timings</h2>
+            </div>
+            <div class="o-section_aside">
+              <p class="o-typography -title-small" data-hours="today-summary">
+                Open Daily · 9:00 AM – 12:30 AM IST
+              </p>
+            </div>
+          </div>
+
+          <div class="c-hours-grid">
+            <article class="c-hours-card" data-hours-day="1">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Monday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Breakfast 9 AM–3 PM · Pizzas till 12 AM</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="2">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Tuesday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Breakfast 9 AM–3 PM · Pizzas till 12 AM</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="3">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Wednesday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Breakfast 9 AM–3 PM · Pizzas till 12 AM</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="4">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Thursday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Breakfast 9 AM–3 PM · Pizzas till 12 AM</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="5">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Friday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Extended Brunch 9 AM–4 PM · Late Night</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="6">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Saturday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Extended Brunch 9 AM–4 PM · Late Night</p>
+            </article>
+            <article class="c-hours-card" data-hours-day="0">
+              <div class="c-hours-card_top">
+                <h3 class="c-hours-card_day">Sunday</h3>
+                <span class="c-hours-badge">Today</span>
+              </div>
+              <p class="c-hours-card_time o-typography -body-medium">09:00 AM – 12:30 AM</p>
+              <p class="c-hours-card_note o-typography -body-small">Family Sunday Brunch · Open Till 12:30 AM</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="c-nav" data-module="nav" aria-label="Quick Visit Actions">
+      <div class="c-nav_sheet-wrap">
+        <div class="c-nav_sheet" data-nav="sheet" aria-hidden="true">
+          <div>
+            <div class="c-nav_title">
+              <h2 class="o-typography -title-medium">Glen’s Bakehouse · Bannerghatta</h2>
+              <button class="c-nav_close" type="button" data-nav="close" aria-label="Close directions panel">✕</button>
+            </div>
+            <p class="c-nav_intro o-typography -body-small">
+              23/1, Arekere, Opposite Mahindra Windchimes, Bannerghatta Road, Bengaluru 560076.
+            </p>
+          </div>
+          <div class="c-nav_row -single">
+            <div class="c-nav_col">
+              <span class="o-typography -label-small">Today’s Hours</span>
+              <p class="o-typography -label-medium" data-nav="live-status">Open daily · 9:00 AM – 12:30 AM IST</p>
+            </div>
+          </div>
+          <a class="c-btn -light" href="https://maps.app.goo.gl/tjZJT57CpjCppjeN7" target="_blank" rel="noopener noreferrer">
+            Get Google Directions
+          </a>
+        </div>
+      </div>
+      <div class="c-nav_links">
+        <button class="c-btn -outlined" type="button" data-nav="toggle" aria-expanded="false">Visit Bakehouse</button>
+        <a class="c-btn -outlined" href="contact.html">Book Cake / Table</a>
+      </div>
+    </nav>
+
+    <footer class="c-footer">
+      <div class="c-footer_inner o-grid -cols-12 -cols-1@laptop-m -gutter-x o-container">
+        <div class="c-footer_scedule u-gc-1/5 u-gc-1/1@laptop-m">
+          <div class="c-schedule" data-module="schedule">
+            <div class="c-schedule_head">
+              <hr class="c-schedule_rule c-double-rule" />
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" />
+                <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              <hr class="c-schedule_rule c-double-rule" />
+            </div>
+            <span class="c-schedule_overline o-typography -label-small">Opening Schedule</span>
+            <div class="c-schedule_nav">
+              <button class="c-schedule_arrow" type="button" data-schedule="prev" aria-label="Previous day">‹</button>
+              <span class="c-schedule_day-display o-typography -headline-small" data-schedule="day">Monday</span>
+              <button class="c-schedule_arrow" type="button" data-schedule="next" aria-label="Next day">›</button>
+            </div>
+            <div class="c-schedule_table" data-schedule="rows"></div>
+          </div>
+        </div>
+        <div class="c-footer_content u-gc-5/13 u-gc-1/1@laptop-m">
+          <div class="c-footer_contact">
+            <div class="c-footer_meta">
+              <span class="o-typography -label-small">Address</span>
+              <a class="o-typography -body-small" href="https://maps.app.goo.gl/tjZJT57CpjCppjeN7" target="_blank" rel="noopener noreferrer">
+                23/1, Arekere, Opp. Mahindra Windchimes<br />Bannerghatta Road, Bengaluru 560076
+              </a>
+            </div>
+            <div class="c-footer_meta">
+              <span class="o-typography -label-small">Instagram</span>
+              <a class="o-typography -body-small" href="https://www.instagram.com/glensbakehouse/" target="_blank" rel="noopener noreferrer">@glensbakehouse</a>
+            </div>
+            <div class="c-footer_meta">
+              <span class="o-typography -label-small">Hours</span>
+              <span class="o-typography -body-small">9:00 AM – 12:30 AM Daily</span>
+            </div>
+          </div>
+          <div class="o-grid -cols-8 -cols-1@tablet -gutter-x -gutter-y">
+            <nav class="c-footer_nav u-gc-1/4 u-gc-1/1@tablet">
+              <a class="c-footer_link o-typography -title-medium" href="../index.html">Home</a>
+              <a class="c-footer_link o-typography -title-medium" href="menu.html">Menu</a>
+              <a class="c-footer_link o-typography -title-medium" href="about.html">Our Story</a>
+              <a class="c-footer_link o-typography -title-medium" href="gallery.html">Gallery</a>
+              <a class="c-footer_link o-typography -title-medium" href="contact.html">Contact</a>
+            </nav>
+          </div>
+          <div class="c-footer_bottom">
+            <span class="o-typography -label-small">© 2026 Glen’s Bakehouse · Bannerghatta Road, Bengaluru</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
