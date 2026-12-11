@@ -12,12 +12,12 @@ html {
   font-size: 16px;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-  background-color: #2b1d14;
+  background-color: #ffffff;
 }
 
 body {
   margin: 0;
-  background-color: #2b1d14;
+  background-color: #ffffff;
   color: var(--ink-cream);
   font-family: var(--font-sans);
   font-size: 1rem;
@@ -35,7 +35,7 @@ svg {
 }
 
 a {
-  color: #e8a24a;
+  color: #d63f27;
   text-decoration: none;
   transition: color 0.25s ease, opacity 0.25s ease;
 }
@@ -53,7 +53,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid #e8a24a;
+  outline: 2px solid #d63f27;
   outline-offset: 3px;
 }
 
@@ -315,8 +315,8 @@ h1, h2, h3, h4, p {
   --current-color: var(--ink-cream);
   background-color: var(--bg-espresso-elevated);
   color: var(--ink-cream);
-  border-top: 1px solid rgba(232, 162, 74, 0.16);
-  border-bottom: 1px solid rgba(232, 162, 74, 0.16);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
+  border-bottom: 1px solid rgba(22, 22, 22, 0.14);
 }
 
 .o-section.-primary-900 {
@@ -324,8 +324,8 @@ h1, h2, h3, h4, p {
   --current-color: var(--ink-cream);
   background-color: var(--bg-espresso-deep);
   color: var(--ink-cream);
-  border-top: 1px solid rgba(232, 162, 74, 0.18);
-  border-bottom: 1px solid rgba(232, 162, 74, 0.18);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
+  border-bottom: 1px solid rgba(22, 22, 22, 0.14);
 }
 
 .o-section.-secondary-700 {
@@ -333,8 +333,8 @@ h1, h2, h3, h4, p {
   --current-color: var(--ink-cream);
   background-color: var(--bg-espresso-deep);
   color: var(--ink-cream);
-  border-top: 1px solid rgba(232, 162, 74, 0.18);
-  border-bottom: 1px solid rgba(232, 162, 74, 0.18);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
+  border-bottom: 1px solid rgba(22, 22, 22, 0.14);
 }
 
 .o-section.-beige {
@@ -342,12 +342,12 @@ h1, h2, h3, h4, p {
   --current-color: var(--ink-cream);
   background-color: var(--bg-espresso-elevated);
   color: var(--ink-cream);
-  border-top: 1px solid rgba(232, 162, 74, 0.18);
-  border-bottom: 1px solid rgba(232, 162, 74, 0.18);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
+  border-bottom: 1px solid rgba(22, 22, 22, 0.14);
 }
 
 .o-section.-divider {
-  border-top: 1px solid rgba(232, 162, 74, 0.22);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
 }
 
 .o-section_header {
@@ -406,7 +406,7 @@ h1, h2, h3, h4, p {
   text-transform: uppercase;
   letter-spacing: 0.11em;
   margin-bottom: 1.15rem;
-  color: #e8a24a;
+  color: #d63f27;
 }
 
 .c-overline::before,
@@ -414,7 +414,7 @@ h1, h2, h3, h4, p {
   content: "";
   width: 2rem;
   height: 1px;
-  background-color: #e8a24a;
+  background-color: #d63f27;
   opacity: 0.85;
 }
 
@@ -424,13 +424,13 @@ h1, h2, h3, h4, p {
 
 .c-double-rule {
   border: 0;
-  border-top: 1px solid rgba(232, 162, 74, 0.45);
-  border-bottom: 1px solid rgba(232, 162, 74, 0.45);
+  border-top: 1px solid rgba(22, 22, 22, 0.14);
+  border-bottom: 1px solid rgba(22, 22, 22, 0.14);
   height: 0.25rem;
   margin: 0;
 }
 
-/* Signature delice.ca Curtain-Fill Buttons — Amber Gold (#E8A24A) on #2B1D14 */
+/* Signature delice.ca Curtain-Fill Buttons — Amber Gold (#d63f27) on #ffffff */
 .c-btn {
   display: inline-flex;
   align-items: center;
@@ -439,9 +439,9 @@ h1, h2, h3, h4, p {
   height: 3rem;
   min-height: 44px;
   padding: 0 2rem;
-  border: 1px solid #e8a24a;
+  border: 1px solid #d63f27;
   background: transparent;
-  color: #2b1d14;
+  color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.8125rem;
   font-weight: 600;
@@ -459,7 +459,7 @@ h1, h2, h3, h4, p {
   content: "";
   position: absolute;
   inset: -0.5px;
-  background-color: #e8a24a;
+  background-color: #d63f27;
   z-index: -1;
   clip-path: inset(0);
   transition: clip-path 0.4s var(--ease-out-expo);
@@ -467,7 +467,7 @@ h1, h2, h3, h4, p {
 
 .c-btn:hover,
 .c-btn:focus-visible {
-  color: #e8a24a;
+  color: #d63f27;
 }
 
 .c-btn:hover::before,
@@ -476,33 +476,33 @@ h1, h2, h3, h4, p {
 }
 
 .c-btn.-light {
-  border-color: #e8a24a;
-  color: #2b1d14;
+  border-color: #d63f27;
+  color: #ffffff;
 }
 
 .c-btn.-light::before {
-  background-color: #e8a24a;
+  background-color: #d63f27;
 }
 
 .c-btn.-light:hover,
 .c-btn.-light:focus-visible {
-  color: #e8a24a;
+  color: #d63f27;
 }
 
 .c-btn.-secondary {
-  border-color: #e8a24a;
-  background-color: #2b1d14;
-  color: #e8a24a;
+  border-color: #d63f27;
+  background-color: #ffffff;
+  color: #d63f27;
 }
 
 .c-btn.-secondary::before {
-  background-color: #e8a24a;
+  background-color: #d63f27;
   clip-path: inset(100% 0 0 0);
 }
 
 .c-btn.-secondary:hover,
 .c-btn.-secondary:focus-visible {
-  color: #2b1d14;
+  color: #ffffff;
 }
 
 .c-btn.-secondary:hover::before,
@@ -511,19 +511,19 @@ h1, h2, h3, h4, p {
 }
 
 .c-btn.-outlined {
-  border-color: #e8a24a;
-  background-color: #2b1d14;
-  color: #e8a24a;
+  border-color: #d63f27;
+  background-color: #ffffff;
+  color: #d63f27;
 }
 
 .c-btn.-outlined::before {
-  background-color: #e8a24a;
+  background-color: #d63f27;
   clip-path: inset(100% 0 0 0);
 }
 
 .c-btn.-outlined:hover,
 .c-btn.-outlined:focus-visible {
-  color: #2b1d14;
+  color: #ffffff;
 }
 
 .c-btn.-outlined:hover::before,

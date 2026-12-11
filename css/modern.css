@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Modern overrides: plain, light, one accent colour.
+   Loaded last, so it can be edited or deleted without touching other files.
+   ========================================================================== */
+
+:root {
+  --font-display: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-italic: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 14px;
+  --line: rgba(22, 22, 22, 0.12);
+}
+
+body { letter-spacing: -0.005em; }
+
+/* ---- Type: one family, no italics, tighter headings ---- */
+em, i,
+.o-typography.-title-large,
+.o-typography.-title-small,
+.c-hero_tagline em { font-style: normal; }
+
+h1, h2, h3,
+.o-section_title,
+.o-typography[class*="-display-"],
+.o-typography[class*="-headline-"],
+.o-typography.-title-medium {
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+.o-typography.-title-small,
+.o-typography.-title-large { font-weight: 400; color: #5c5c5c; }
+
+.c-hero_tagline {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  font-size: clamp(3.25rem, 2rem + 6vw, 6.5rem);
+}
+.c-hero_tagline em { color: var(--accent-gold); }
+
+/* ---- Small labels: plain text, not tracked-out caps with side rules ---- */
+.c-overline,
+.o-typography.-label-small,
+.o-typography.-label-medium,
+.o-typography.-label-large {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+.c-overline { font-size: 0.9rem; color: var(--accent-gold); }
+.c-overline::before,
+.c-overline::after { display: none !important; }
+.c-hero_title { font-size: 1rem; color: var(--accent-gold); }
+
+/* ---- Remove decoration ---- */
+.c-double-rule,
+.c-hero_paths,
+.c-hero_arch-mask,
+.c-callout_shapes,
+.c-media-text_shape,
+.c-cta_arc-svg,
+.c-header_message-dot,
+.c-schedule_head { display: none !important; }
+
+.c-header_banner .c-double-rule { display: none !important; }
+
+/* Stamps become plain stat blocks */
+.c-stamp,
+.c-stamp.-xs,
+.c-stamp.-sm {
+  width: auto;
+  aspect-ratio: auto;
+  border-radius: var(--radius);
+  background: #f6f4f0;
+  padding: 1.5rem 1.75rem;
+  align-items: flex-start;
+  text-align: left;
+}
+.c-stamp::before,
+.c-stamp::after { display: none !important; }
+.c-footer_stamp { display: none !important; }
+.c-header_logo-sub { display: none; }
+.c-header_logo-wordmark { font-weight: 700; letter-spacing: -0.04em; }
+
+/* ---- Buttons: solid, rounded, no sliding fills ---- */
+.c-btn {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  padding: 0.85rem 1.5rem;
+  box-shadow: none;
+}
+.c-btn::before { display: none !important; }
+.c-btn { background: var(--accent-gold); color: #fff; border: 1px solid var(--accent-gold); }
+.c-btn:hover, .c-btn:focus-visible { background: var(--accent-gold-hover); border-color: var(--accent-gold-hover); color: #fff; }
+.c-btn.-secondary,
+.c-btn.-outlined { background: transparent; color: #161616; border: 1px solid #161616; }
+.c-btn.-secondary:hover, .c-btn.-outlined:hover,
+.c-btn.-secondary:focus-visible, .c-btn.-outlined:focus-visible { background: #161616; color: #fff; border-color: #161616; }
+.c-btn.-light { background: #161616; color: #fff; border-color: #161616; }
+.c-btn.-light:hover, .c-btn.-light:focus-visible { background: #333; border-color: #333; color: #fff; }
+
+/* ---- Navigation ---- */
+.c-header_link { text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 500; color: #161616; }
+.c-header_link:hover, .c-header_link.is-active { color: var(--accent-gold); }
+.c-header_hours-note { color: #5c5c5c; }
+
+/* ---- Images and cards: simple rounded rectangles ---- */
+img { border-radius: var(--radius); }
+.c-callout_image, .c-callout_media,
+.c-promotions_image, .c-promotions_media-wrap { border-radius: var(--radius); }
+.c-hero_media, .c-hero_image { border-radius: 20px; }
+.c-hero_media { overflow: hidden; }
+.c-event, .c-hours-card, .c-ritual-card { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: none; overflow: hidden; }
+.c-event:hover, .c-ritual-card:hover { box-shadow: 0 8px 28px rgba(0, 0, 0, 0.07); }
+.c-nav_sheet, .c-nav_links .c-btn { box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1); }
+
+/* ---- Even, calm section backgrounds ---- */
+.o-section.-primary-500 { background: #f6f4f0; color: #161616; }
+.o-section.-primary-500 .c-btn.-light { background: #161616; color: #fff; }
+.o-section.-secondary-700,
+.o-section.-primary-900 { background: #161616; color: #fff; }
+.o-section.-secondary-700 h2, .o-section.-secondary-700 p,
+.o-section.-primary-900 h2, .o-section.-primary-900 p { color: #fff; }
+.o-section.-secondary-700 .c-overline,
+.o-section.-primary-900 .c-overline { color: #ff8a73; }
+.o-section.-secondary-700 .c-btn.-light,
+.o-section.-primary-900 .c-btn.-light { background: #fff; color: #161616; border-color: #fff; }
+.o-section.-beige { background: #f6f4f0; }
+
+.c-footer { background: #161616; color: #fff; }
+.c-footer a, .c-footer .o-typography { color: #fff; }
+.c-footer a:hover { color: #ff8a73; }
+.c-footer_inner { border-top: 0; }
+
+/* Accordion */
+.c-accordion { border-color: var(--line); }
+.c-accordion_head .o-typography { font-weight: 500; letter-spacing: -0.015em; }
+.c-review-meta { color: #5c5c5c; }
+
+/* ---- Fix: captions marked hidden must actually be hidden ---- */
+[hidden] { display: none !important; }
+
+/* ---- No tilted cards, no circle crops ---- */
+.c-statistics_item { transform: none !important; }
+.c-callout_media,
+.c-statistics_media,
+.c-promotions_media-wrap,
+.c-medias_media:nth-child(2) { border-radius: var(--radius); border-width: 0; outline: 0; }
+.c-medias_media:nth-child(2) { border: 6px solid #161616; }
+.c-callout_media img, .c-statistics_media img, .c-promotions_media-wrap img { border-radius: 0; }
+.c-promotions_sticky { border: 0; border-radius: 20px; }
+.c-promotions_backsplash { display: none; }
+.c-event_header { text-align: left; align-items: flex-start; }
+.c-callout_title { letter-spacing: -0.035em; }
+
+/* ---- Bestsellers: prev/next are for small screens only; tighter caption ---- */
+@media (min-width: 901px) {
+  .c-promotions_mobile-nav { display: none; }
+  .c-promotions_caption { min-height: 6.5rem; }
+  .c-promotions_media-wrap { width: clamp(180px, 34vh, 21rem); }
+}
+
+/* ---- Stats: tidy grid instead of scattered stickers ---- */
+.c-statistics {
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.c-statistics_item {
+  position: static;
+  width: 100%;
+  aspect-ratio: auto;
+}
+.c-statistics_media { aspect-ratio: 4 / 3; height: auto; }
+.c-statistics_stamp { height: 100%; justify-content: flex-end; min-height: 11rem; }
+.c-statistics_item:nth-child(1),
+.c-statistics_item:nth-child(6) { grid-row: span 1; }
+@media (max-width: 800px) {
+  .c-statistics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Floating action bar: shadow on the buttons only, none on the wrapper */
+.c-nav_links { box-shadow: none; background: transparent; gap: 0.5rem; }
+.c-nav_links .c-btn { background: #161616; color: #fff; border-color: #161616; box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
+.c-nav_links .c-btn:hover { background: #333; border-color: #333; }
+.c-nav_sheet { border-radius: var(--radius); }
+
+/* Footer schedule widget on the dark footer */
+.c-schedule { background: transparent !important; color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius); }
+.c-schedule *, .c-schedule_day-display, .c-schedule_note { color: #fff; }
+.c-schedule [class*="row"], .c-schedule_table > * { border-color: rgba(255,255,255,0.15) !important; }
+.c-schedule_arrow { border-color: rgba(255,255,255,0.3); color: #fff; background: transparent; }
+.c-footer .o-typography.-label-small { color: rgba(255,255,255,0.6); }
+.c-footer_bottom .o-typography { color: rgba(255,255,255,0.7); }

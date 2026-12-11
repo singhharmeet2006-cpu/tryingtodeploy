@@ -278,9 +278,9 @@
       const radius = Math.max(width, height) * (active ? 0.36 : 0.28);
 
       const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
-      grad.addColorStop(0, "rgba(232, 162, 74, 0.34)");
-      grad.addColorStop(0.5, "rgba(232, 162, 74, 0.14)");
-      grad.addColorStop(1, "rgba(232, 162, 74, 0)");
+      grad.addColorStop(0, "rgba(214, 63, 39, 0.34)");
+      grad.addColorStop(0.5, "rgba(214, 63, 39, 0.14)");
+      grad.addColorStop(1, "rgba(214, 63, 39, 0)");
 
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, width, height);

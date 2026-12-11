@@ -1,6 +1,6 @@
 /* ==========================================================================
    Glen's Bakehouse — Design Tokens (Adapted from delice.ca)
-   Palette: Deep Espresso (#2B1D14) & Roasted Amber Gold (#E8A24A)
+   Palette: Deep Espresso (#ffffff) & Roasted Amber Gold (#d63f27)
    ========================================================================== */
 
 :root {
@@ -20,65 +20,65 @@
   --container-spacing-md: clamp(20px, 16px + 2.8vw, 4rem);
 
   /* Deep Espresso & Amber Gold Palette */
-  --bg-espresso: #2b1d14;
-  --bg-espresso-rgb: 43, 29, 20;
-  --bg-espresso-deep: #21150e;
-  --bg-espresso-elevated: #36251a;
-  --bg-espresso-warm: #422d20;
+  --bg-espresso: #ffffff;
+  --bg-espresso-rgb: 255, 255, 255;
+  --bg-espresso-deep: #f6f4f0;
+  --bg-espresso-elevated: #f6f4f0;
+  --bg-espresso-warm: #efece6;
 
-  --accent-gold: #e8a24a;
-  --accent-gold-rgb: 232, 162, 74;
-  --accent-gold-hover: #f2b76b;
-  --ink-on-gold: #2b1d14;
+  --accent-gold: #d63f27;
+  --accent-gold-rgb: 214, 63, 39;
+  --accent-gold-hover: #b8321d;
+  --ink-on-gold: #ffffff;
 
-  --ink-cream: #f7efe2;
-  --ink-cream-rgb: 247, 239, 226;
-  --ink-muted: #d6c3ad;
+  --ink-cream: #161616;
+  --ink-cream-rgb: 22, 22, 22;
+  --ink-muted: #5c5c5c;
 
-  --neutral-100: #36251a;
-  --neutral-100-rgb: 54, 37, 26;
-  --on-neutral-100: #f7efe2;
-  --on-neutral-100-alt: #e8a24a;
+  --neutral-100: #f6f4f0;
+  --neutral-100-rgb: 246, 244, 240;
+  --on-neutral-100: #161616;
+  --on-neutral-100-alt: #d63f27;
 
-  --neutral-300: #2b1d14;
-  --neutral-300-rgb: 43, 29, 20;
-  --on-neutral-300: #f7efe2;
-  --on-neutral-300-alt: #f7efe2;
+  --neutral-300: #ffffff;
+  --neutral-300-rgb: 255, 255, 255;
+  --on-neutral-300: #161616;
+  --on-neutral-300-alt: #161616;
 
-  --beige-200: #36251a;
-  --beige-200-rgb: 54, 37, 26;
+  --beige-200: #f6f4f0;
+  --beige-200-rgb: 246, 244, 240;
 
-  --neutral-900: #180f0a;
-  --on-neutral-900: #f7efe2;
+  --neutral-900: #161616;
+  --on-neutral-900: #161616;
 
-  --primary-300: #e8a24a;
-  --primary-300-rgb: 232, 162, 74;
-  --on-primary-300: #2b1d14;
-  --on-primary-300-alt: #2b1d14;
+  --primary-300: #d63f27;
+  --primary-300-rgb: 214, 63, 39;
+  --on-primary-300: #ffffff;
+  --on-primary-300-alt: #ffffff;
 
-  --primary-500: #e8a24a;
-  --primary-500-rgb: 232, 162, 74;
-  --on-primary-500: #2b1d14;
+  --primary-500: #d63f27;
+  --primary-500-rgb: 214, 63, 39;
+  --on-primary-500: #ffffff;
 
-  --primary-900: #21150e;
-  --primary-900-rgb: 33, 21, 14;
-  --on-primary-900: #f7efe2;
+  --primary-900: #f6f4f0;
+  --primary-900-rgb: 246, 244, 240;
+  --on-primary-900: #161616;
 
-  --secondary-500: #3f2b1e;
-  --secondary-500-rgb: 63, 43, 30;
-  --on-secondary-500: #f7efe2;
+  --secondary-500: #efece6;
+  --secondary-500-rgb: 246, 244, 240;
+  --on-secondary-500: #161616;
 
-  --secondary-700: #21150e;
-  --secondary-700-rgb: 33, 21, 14;
-  --on-secondary-700: #f7efe2;
+  --secondary-700: #f6f4f0;
+  --secondary-700-rgb: 246, 244, 240;
+  --on-secondary-700: #161616;
 
   /* Supporting Promotion Backsplash & Architectural Tones */
-  --brick-500: #5c3121;
-  --caramel-500: #744a26;
-  --sage-500: #3d4732;
-  --mocha-500: #3a271c;
-  --roast-500: #4c2e1f;
-  --almond-600: #59402d;
+  --brick-500: #efece6;
+  --caramel-500: #efece6;
+  --sage-500: #efece6;
+  --mocha-500: #efece6;
+  --roast-500: #efece6;
+  --almond-600: #efece6;
 
   /* Active Context Variables */
   --current-background-color: var(--bg-espresso);
@@ -86,9 +86,9 @@
   --vw-diagonal: 150vmax;
 
   /* Typography Families */
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-italic: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "DM Sans", system-ui, sans-serif;
+  --font-italic: "DM Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* Motion & Easing Curves */
   --ease-out-expo: cubic-bezier(0.23, 1, 0.32, 1);
